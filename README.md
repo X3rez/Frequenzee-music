@@ -55,6 +55,3 @@ Dos reglas que evitan problemas reales:
 
 `src/visualization/quality.ts` limita los píxeles por frame, que es lo que frena a una GPU integrada. En Auto, cada modo recuerda el nivel que tu equipo sostiene.
 
-## Comprobaciones
-
-Añade `?2d` a la dirección para ver el osciloscopio que se usa cuando no hay WebGL 2.
