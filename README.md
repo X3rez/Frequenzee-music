@@ -12,7 +12,7 @@ npm run typecheck
 
 `three` está fijado en 0.187.0: `postprocessing` aún no admite 0.188.
 
-## Teclado
+## Teclado 
 
 | Tecla | Acción |
 |---|---|
